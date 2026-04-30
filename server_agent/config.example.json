@@ -1,0 +1,6 @@
+{
+  "server_id": 1,
+  "agent_token": "PASTE_TOKEN_FROM_SERVER_DETAIL_PAGE",
+  "backend_url": "http://192.168.1.10:5000",
+  "interval_seconds": 60
+}

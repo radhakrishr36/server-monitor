@@ -1,0 +1,54 @@
+# Node modules (always ignore)
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+!.env.example   # keep sample env file if needed
+
+# Build / output folders
+dist/
+build/
+out/
+.next/
+.cache/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache
+.npm
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Misc
+*.tgz
+
